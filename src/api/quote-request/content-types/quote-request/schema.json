@@ -1,0 +1,41 @@
+{
+  "kind": "collectionType",
+  "collectionName": "quote_requests",
+  "info": {
+    "singularName": "quote-request",
+    "pluralName": "quote-requests",
+    "displayName": "Quote Request"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "customer_name": {
+      "type": "string"
+    },
+    "email": {
+      "type": "email"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "company": {
+      "type": "string"
+    },
+    "items": {
+      "type": "json"
+    },
+    "notes": {
+      "type": "text"
+    },
+    "qoutestatus": {
+      "type": "enumeration",
+      "enum": [
+        "New",
+        "Processing",
+        "Completed"
+      ]
+    }
+  }
+}
